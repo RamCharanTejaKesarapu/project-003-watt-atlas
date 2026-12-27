@@ -219,6 +219,5 @@ function camelCase(str) {
 
 // Aliases for chart renders to match function names
 function renderEnergyChart(data) { renderEnergyProfile(data); }
-function renderCashFlowChart(data) { renderCashFlow(data); }
 
 document.addEventListener('DOMContentLoaded', init);
